@@ -1,0 +1,72 @@
+{
+  "scenario": "B2B SaaS Startup — DataDash Inc",
+  "description": "A B2B SaaS company providing analytics dashboards. Processes employee data on behalf of enterprise clients (data processor role) and also has its own direct customers.",
+  "userAnswers": [
+    {
+      "question": "Data Controller Identity",
+      "answer": "DataDash Inc, 150 Tech Park Drive, Suite 300, Dublin D02 XY12, Ireland. Email: dpo@datadash.io, Phone: +353 1 234 5678"
+    },
+    {
+      "question": "Data Protection Officer",
+      "answer": "Yes, our DPO is Sarah Chen, reachable at dpo@datadash.io."
+    },
+    {
+      "question": "Purpose of Processing",
+      "answer": "1) Providing our SaaS analytics platform to clients, 2) Managing client accounts and billing, 3) Processing employee data on behalf of our enterprise clients (as a data processor), 4) Internal product improvement and usage analytics, 5) Recruitment — processing job applicant data."
+    },
+    {
+      "question": "Legal Basis",
+      "answer": "SaaS platform delivery and billing: contract. Processing on behalf of clients: contract (data processing agreement). Product improvement: legitimate interest. Recruitment: consent and legitimate interest."
+    },
+    {
+      "question": "Categories of Personal Data",
+      "answer": "For our direct customers: name, email, company name, job title, billing information. For data we process on behalf of clients: employee names, emails, department, performance metrics (as defined by each client). For job applicants: name, email, CV, interview notes."
+    },
+    {
+      "question": "Data Recipients / Sharing",
+      "answer": "AWS (cloud hosting), Stripe (billing), HubSpot (CRM for sales), Intercom (customer support chat), Greenhouse (recruitment). We also use sub-processors listed on our website at datadash.io/sub-processors."
+    },
+    {
+      "question": "International Transfers",
+      "answer": "Yes. AWS eu-west-1 region for EU data, but some sub-processors are US-based. We use SCCs with all US sub-processors and have a Data Processing Addendum (DPA) available for enterprise clients."
+    },
+    {
+      "question": "Retention Period",
+      "answer": "Client account data: duration of contract + 2 years. Data processed on behalf of clients: as per client's DPA (typically deleted within 30 days of contract end). Job applicant data: 1 year after application. Usage analytics: aggregated after 90 days."
+    },
+    {
+      "question": "Data Subject Rights",
+      "answer": "Standard GDPR rights. For data we process on behalf of clients, data subjects should contact the client (data controller) directly."
+    },
+    {
+      "question": "Automated Decision-Making / Profiling",
+      "answer": "Our platform generates analytics dashboards which may include automated profiling of client employees (e.g., performance scores). However, DataDash does not make decisions based on this data — our clients do. We inform clients in our DPA that they must conduct DPIAs if using profiling features."
+    },
+    {
+      "question": "Right to Complain",
+      "answer": "The Irish Data Protection Commission (DPC) is our lead supervisory authority. Website: dataprotection.ie"
+    },
+    {
+      "question": "Source of Data",
+      "answer": "Direct customers: collected directly during sign-up and usage. Enterprise client data: received from the client via API integration. Job applicants: collected directly through our careers page and Greenhouse."
+    },
+    {
+      "question": "Obligation to Provide Data",
+      "answer": "For direct customers: name and email are required to create an account (contractual). Billing info is required for paid plans. Not providing this means they cannot use the platform. Job applicants: providing CV data is voluntary but necessary for application consideration."
+    }
+  ],
+  "expectedNoticeSections": [
+    "Who We Are",
+    "Data Protection Officer",
+    "What Personal Data We Collect",
+    "How We Use Your Data",
+    "Who We Share Your Data With",
+    "International Data Transfers",
+    "How Long We Keep Your Data",
+    "Your Rights",
+    "Automated Decision-Making",
+    "How to Complain",
+    "Changes to This Notice",
+    "Contact Us"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "scenario": "Online Store — ShopWell Ltd",
+  "description": "Small e-commerce business selling sustainable home goods. Collects customer data for orders, marketing, and analytics.",
+  "userAnswers": [
+    {
+      "question": "Data Controller Identity",
+      "answer": "ShopWell Ltd, 42 Green Lane, London EC2A 4PQ, United Kingdom. Email: privacy@shopwell.co.uk, Phone: +44 20 7946 0958"
+    },
+    {
+      "question": "Data Protection Officer",
+      "answer": "We don't have a dedicated DPO. Privacy queries can be sent to privacy@shopwell.co.uk."
+    },
+    {
+      "question": "Purpose of Processing",
+      "answer": "We process data for: 1) Fulfilling customer orders and deliveries, 2) Sending marketing emails (with consent), 3) Website analytics to improve user experience, 4) Fraud prevention on payments."
+    },
+    {
+      "question": "Legal Basis",
+      "answer": "Order fulfilment: contract. Marketing emails: consent. Analytics: legitimate interest. Fraud prevention: legitimate interest."
+    },
+    {
+      "question": "Categories of Personal Data",
+      "answer": "Full name, email address, shipping address, phone number, payment card details (processed by Stripe, we don't store them), IP address, cookies, browsing behaviour on our site."
+    },
+    {
+      "question": "Data Recipients / Sharing",
+      "answer": "Stripe for payment processing, Royal Mail and DPD for deliveries, Mailchimp for marketing emails, Google Analytics for website analytics."
+    },
+    {
+      "question": "International Transfers",
+      "answer": "Yes — Stripe and Mailchimp are US-based. They use Standard Contractual Clauses (SCCs) and are certified under the EU-US Data Privacy Framework."
+    },
+    {
+      "question": "Retention Period",
+      "answer": "Order data: 7 years (tax/legal requirements). Marketing consent records: until consent is withdrawn. Analytics cookies: 13 months. Account data: until the customer deletes their account."
+    },
+    {
+      "question": "Data Subject Rights",
+      "answer": "Standard GDPR rights apply."
+    },
+    {
+      "question": "Automated Decision-Making / Profiling",
+      "answer": "No automated decision-making. We do use basic product recommendations but these don't have legal effects on customers."
+    },
+    {
+      "question": "Right to Complain",
+      "answer": "Customers can complain to the Information Commissioner's Office (ICO) at ico.org.uk."
+    },
+    {
+      "question": "Source of Data",
+      "answer": "All data is collected directly from customers when they create an account, place an order, or sign up for our newsletter."
+    },
+    {
+      "question": "Obligation to Provide Data",
+      "answer": "Providing name, email, and address is required to fulfil orders (contractual necessity). Marketing consent is optional. If customers don't provide required data, we cannot process their order."
+    }
+  ],
+  "expectedNoticeSections": [
+    "Who We Are",
+    "Data Protection Officer",
+    "What Personal Data We Collect",
+    "How We Use Your Data",
+    "Who We Share Your Data With",
+    "International Data Transfers",
+    "How Long We Keep Your Data",
+    "Your Rights",
+    "Automated Decision-Making",
+    "How to Complain",
+    "Changes to This Notice",
+    "Contact Us"
+  ]
+}

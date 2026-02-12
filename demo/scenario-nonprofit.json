@@ -1,0 +1,72 @@
+{
+  "scenario": "Nonprofit Organisation — GreenFuture NGO",
+  "description": "A small environmental nonprofit that collects minimal data for newsletters and donation processing. Simple data flows, no international transfers.",
+  "userAnswers": [
+    {
+      "question": "Data Controller Identity",
+      "answer": "GreenFuture NGO, Registered Charity No. 1234567, 8 Oak Street, Manchester M1 2AB, United Kingdom. Email: info@greenfuture.org.uk, Phone: +44 161 555 0199"
+    },
+    {
+      "question": "Data Protection Officer",
+      "answer": "We don't have a DPO — we're a small charity with fewer than 10 staff. Privacy questions go to info@greenfuture.org.uk."
+    },
+    {
+      "question": "Purpose of Processing",
+      "answer": "1) Sending our monthly newsletter about environmental campaigns, 2) Processing one-off and recurring donations, 3) Managing volunteer sign-ups for local events, 4) Gift Aid declarations (UK tax benefit for charities)."
+    },
+    {
+      "question": "Legal Basis",
+      "answer": "Newsletter: consent (opt-in on website). Donations: contract (processing the donation) and legal obligation (Gift Aid records for HMRC). Volunteer management: legitimate interest."
+    },
+    {
+      "question": "Categories of Personal Data",
+      "answer": "Name, email address, postal address (for Gift Aid), phone number (optional, for volunteers), donation amounts and dates, bank details or card details (for donations, processed by GoCardless)."
+    },
+    {
+      "question": "Data Recipients / Sharing",
+      "answer": "GoCardless for donation processing, Mailchimp for newsletter distribution, HMRC for Gift Aid claims (legal requirement)."
+    },
+    {
+      "question": "International Transfers",
+      "answer": "Mailchimp is US-based but we use their EU data centre option, so data stays in the EU. GoCardless is UK-based. No other international transfers."
+    },
+    {
+      "question": "Retention Period",
+      "answer": "Newsletter subscribers: until they unsubscribe. Donation records and Gift Aid declarations: 7 years (HMRC requirement). Volunteer data: 2 years after their last event participation."
+    },
+    {
+      "question": "Data Subject Rights",
+      "answer": "Standard GDPR rights apply. People can unsubscribe from the newsletter at any time using the link in each email."
+    },
+    {
+      "question": "Automated Decision-Making / Profiling",
+      "answer": "No. We don't do any automated decision-making or profiling."
+    },
+    {
+      "question": "Right to Complain",
+      "answer": "Supporters can complain to the ICO at ico.org.uk if they're unhappy with how we handle their data."
+    },
+    {
+      "question": "Source of Data",
+      "answer": "All data is collected directly from supporters — through our website sign-up forms, donation pages, and event registration forms."
+    },
+    {
+      "question": "Obligation to Provide Data",
+      "answer": "Name and email are needed to receive the newsletter. Name, address, and payment details are needed to process donations. Gift Aid requires full name and address (legal requirement). Not providing data means we can't deliver those services."
+    }
+  ],
+  "expectedNoticeSections": [
+    "Who We Are",
+    "Data Protection Officer",
+    "What Personal Data We Collect",
+    "How We Use Your Data",
+    "Who We Share Your Data With",
+    "International Data Transfers",
+    "How Long We Keep Your Data",
+    "Your Rights",
+    "Automated Decision-Making",
+    "How to Complain",
+    "Changes to This Notice",
+    "Contact Us"
+  ]
+}

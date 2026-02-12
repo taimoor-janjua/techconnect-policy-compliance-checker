@@ -1,0 +1,29 @@
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Dependencies
+node_modules/
+bin/
+obj/
+
+# Build outputs
+dist/
+out/
+publish/
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Secrets
+appsettings.Development.json
+*.pfx

@@ -1,0 +1,84 @@
+name: Deploy AI Privacy Notice Copilot
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+env:
+  DOTNET_VERSION: '8.0.x'
+  NODE_VERSION: '20.x'
+  AZURE_WEBAPP_NAME: 'privacy-notice-api'     # Update with your App Service name
+  AZURE_SWA_NAME: 'privacy-notice-frontend'   # Update with your SWA name
+
+jobs:
+  # ─── Backend: Build, Test & Deploy ───
+  backend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: src/backend
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: ${{ env.DOTNET_VERSION }}
+
+      - name: Restore
+        run: dotnet restore PrivacyNotice.Api/PrivacyNotice.Api.csproj
+
+      - name: Build
+        run: dotnet build PrivacyNotice.Api/PrivacyNotice.Api.csproj -c Release --no-restore
+
+      - name: Test
+        run: dotnet test PrivacyNotice.Api.Tests/PrivacyNotice.Api.Tests.csproj -c Release --no-build --verbosity normal
+
+      - name: Publish
+        run: dotnet publish PrivacyNotice.Api/PrivacyNotice.Api.csproj -c Release -o ./publish
+
+      - name: Deploy to Azure App Service
+        uses: azure/webapps-deploy@v3
+        with:
+          app-name: ${{ env.AZURE_WEBAPP_NAME }}
+          package: src/backend/publish
+          # publish-profile: ${{ secrets.AZURE_WEBAPP_PUBLISH_PROFILE }}
+
+  # ─── Frontend: Build, Test & Deploy ───
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: src/frontend
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: src/frontend/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run tests
+        run: npm test
+
+      - name: Build
+        run: npm run build
+        env:
+          VITE_API_URL: https://${{ env.AZURE_WEBAPP_NAME }}.azurewebsites.net
+
+      - name: Deploy to Azure Static Web App
+        uses: Azure/static-web-apps-deploy@v1
+        with:
+          azure_static_web_apps_api_token: ${{ secrets.AZURE_SWA_DEPLOYMENT_TOKEN }}
+          action: upload
+          app_location: src/frontend
+          output_location: dist
+          skip_app_build: true
